@@ -1,0 +1,187 @@
+.btn {
+  border: none;
+  color: rgb(255, 255, 255);
+  background-color: #f34a47;
+  padding: 5px 15px;
+  border-radius: 15px;
+}
+.body {
+  margin: 0;
+  font-family: "Mozilla Headline", sans-serif;
+  font-optical-sizing: auto;
+}
+.header {
+  width: auto;
+  background-color: #0171f9;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 50px;
+}
+.logo {
+  width: 100px;
+}
+.header_link a {
+  color: wheat;
+  padding: 5px 15px;
+  text-decoration: none;
+  border-radius: 15px;
+}
+.header_link a:hover {
+  background-color: #2386fe;
+  color: rgb(255, 255, 255);
+}
+.header_link button {
+  border: none;
+  color: rgb(255, 255, 255);
+  background-color: #f34a47;
+  padding: 5px 15px;
+  border-radius: 15px;
+}
+.btn:hover {
+  background-color: #ee626b;
+}
+.landing-pag {
+    width: auto;
+  display: flex;
+  justify-content: space-between;
+  background-color: #0171f9;
+  align-items: center;
+  padding: 25px 50px;
+  color: #ffffff;
+  border-radius: 0 0 50px 50px;
+}
+.landing-pag-search input {
+  border-radius: 50px;
+  border: none;
+  outline: none;
+  height: 30px;
+  padding: 0 10px;
+}
+.landing-pag-search button {
+  position: absolute;
+  left: 200px;
+  /* background-color: #ee626b;
+    color: #ffffff; */
+
+  border-radius: 50px;
+  border: none;
+  outline: none;
+  height: 30px;
+  padding: 0 10px;
+}
+.landing-pag-img-contener img {
+  border-radius: 20px;
+  width: 250px;
+}
+.landing-pag-lift {
+  width: 450px;
+}
+.trending-contemer {
+  padding: 25px 50px;
+}
+.trending-contemer span {
+  color: #ee626b;
+  text-transform: uppercase;
+  font-size: 14px;
+}
+.trendingheader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.trendingheader h1 {
+  margin-top: 0;
+}
+.trending-cards {
+  display: flex;
+  gap: 12px;
+}
+.card {
+  width: 300px;
+  border-radius: 30px;
+  background-color: #eeeeee;
+
+  /* background-color: rgb(244, 134, 0); */
+}
+.icon {
+  width: 50px;
+}
+.card-info {
+  display: flex;
+  justify-content: space-between;
+  padding: 5px 25px;
+  align-items: center;
+}
+.thamb {
+  border-radius: 30px 30px 0 0;
+}
+.card-top {
+  width: 200px;
+  border-radius: 30px;
+  background-color: #ffffff;
+}
+.thamb-top {
+  width: 200px;
+  border-radius: 30px;
+}
+.top-game {
+  background-color: #eeeeee;
+  border-radius: 30px;
+  width: auto;
+}
+.card-info-top {
+  align-items: center;
+  text-align: center;
+}
+.card-info-top button {
+  height: 30px;
+}
+.card-name-top {
+  margin: 10px 0;
+}
+.top-game-titel {
+  text-align: center;
+  margin: 100px 0 50px 0;
+}
+.top-game-titel h2 {
+  color: #ee626b;
+}
+.Recomanded-card {
+  display: flex;
+  margin: 50px;
+}
+.top-card2 {
+  background-color: #0171f9;
+  height: 250px;
+  size: 50;
+  width: 235px;
+  border-radius: 30px;
+  margin: 20px;
+}
+.top-card2 p {
+  margin: 20px;
+  font-size: 30px;
+  color: #eeeeee;
+  text-align: center;
+}
+.top-card2 img {
+  border-radius: 0 0 30px 30px;
+}
+.top-game{
+    width: auto;
+
+}
+.foter{
+    margin: 200px 0 0 0;
+    padding: 30px;
+    border-radius: 30px 30px 0 0;
+    width: auto;
+    height: 100px;
+    background-color: #2386fe;
+    color: #eeeeee;
+    text-align: center;
+    text-align-last: center;
+    font-size: xx-large;
+
+}
